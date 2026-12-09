@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1321"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AOV Mod Manager (1.64.1.11)"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="#1D2D44"
+        android:padding="14dp"
+        android:text="Memeriksa status Shizuku..."
+        android:textColor="#64DFDF"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnCheckShizuku"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#3E5C76"
+        android:text="Hubungkan / Izin Shizuku"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnModZip"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#1976D2"
+        android:text="Mod via File (.ZIP)"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnModVideo"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#1976D2"
+        android:text="Mod Video Lobby (.MP4)"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnResetMod"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#D32F2F"
+        android:text="Sửa Lỗi / Reset Mod"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
